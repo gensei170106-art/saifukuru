@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
+<meta name="apple-mobile-web-app-title" content="さいふくる">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="theme-color" content="#ffffff">
+<title>さいふくる</title>
+<link rel="stylesheet" href="app.css">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="robots" content="noindex, nofollow">
+<meta name="claude:search" content="給料日から次の給料日までを1サイクルとして、残り使える金額と1日あたりの予算を出す家計簿アプリ。日々の支出と臨時収入を記録し、カレンダーで予算内かどうかを色分けし、月末に締めて残りを貯金として確定する。白基調のシンプルな画面で、下のタブでホーム・入力・カレンダー・設定を切り替える。">
+<link id="favicon" rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20viewBox%3D%220%200%20512%20512%22%3E%3Crect%20width%3D%22512%22%20height%3D%22512%22%20rx%3D%22112%22%20fill%3D%22%23ffffff%22%2F%3E%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22160%22%20fill%3D%22none%22%20stroke%3D%22%23059669%22%20stroke-width%3D%2214%22%2F%3E%3Ccircle%20cx%3D%22256%22%20cy%3D%22256%22%20r%3D%22132%22%20fill%3D%22none%22%20stroke%3D%22%2310b981%22%20stroke-opacity%3D%220.35%22%20stroke-width%3D%223%22%20stroke-dasharray%3D%224%2010%22%2F%3E%3Cg%20fill%3D%22none%22%20stroke%3D%22%23059669%22%20stroke-width%3D%2230%22%20stroke-linecap%3D%22round%22%20stroke-linejoin%3D%22round%22%3E%3Cpath%20d%3D%22M190%20160%20L256%20258%20L322%20160%22%2F%3E%3Cpath%20d%3D%22M256%20258%20V362%22%2F%3E%3Cpath%20d%3D%22M198%20276%20H314%22%2F%3E%3Cpath%20d%3D%22M198%20318%20H314%22%2F%3E%3C%2Fg%3E%3Cpath%20d%3D%22M400%2070%20Q400%20110%20440%20110%20Q400%20110%20400%20150%20Q400%20110%20360%20110%20Q400%20110%20400%2070%20Z%22%20fill%3D%22%23fbbf24%22%2F%3E%3Cpath%20d%3D%22M446%20154%20Q446%20170%20462%20170%20Q446%20170%20446%20186%20Q446%20170%20430%20170%20Q446%20170%20446%20154%20Z%22%20fill%3D%22%2334d399%22%2F%3E%3C%2Fsvg%3E">
+<style>
+  html, body { margin: 0; background: #f8fafc; -webkit-tap-highlight-color: transparent; }
+  body { font-family: -apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Noto Sans JP', 'Segoe UI', sans-serif; overscroll-behavior-y: none; }
+  main { padding-top: calc(1.25rem + env(safe-area-inset-top, 0px)) !important; padding-bottom: calc(6.5rem + env(safe-area-inset-bottom, 0px)) !important; }
+  nav.bottom-nav { padding-bottom: env(safe-area-inset-bottom, 0px); }
+  body.kb-open nav.bottom-nav { display: none; }
+  .fixed.inset-0 > div { padding-bottom: env(safe-area-inset-bottom, 0px); }
+  input, textarea { font-size: 16px; }
+</style>
+</head>
+<body>
+<div id="root"></div>
+<script src="react.production.min.js"></script>
+<script src="react-dom.production.min.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
