@@ -1713,7 +1713,7 @@ function PayCycleWallet() {
     }, React.createElement("span", {
       className: `text-xs font-bold leading-tight ${labelColor}`
     }, showMonth ? `${d.getMonth() + 1}/${d.getDate()}` : d.getDate()), status === 'nospend' && React.createElement(Sparkles, {
-      className: `absolute top-1 right-1 w-3 h-3 ${t.sparkle}`
+      className: `absolute ${showMonth ? 'top-5' : 'top-1'} right-1 w-3 h-3 ${t.sparkle}`
     }), React.createElement("div", {
       className: "mt-auto leading-tight w-full"
     }, v.exp > 0 && React.createElement("div", {

@@ -531,6 +531,9 @@ video {
 .top-1 {
   top: 0.25rem;
 }
+.top-5 {
+  top: 1.25rem;
+}
 .z-40 {
   z-index: 40;
 }
